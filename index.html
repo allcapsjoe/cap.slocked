@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>cap.slocked.com</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta name="description" content="A text transfomation tool. Convert a block of text to UPPERCASE, lowercase, Sentance case, or Title Case. Have you ever typed a long paragraph only to realize the Caps Lock button has been on the whole? I call the CAPSLOCKED! This tool is a really easy way to fix your text.">
+		<meta name="keywords" content="text tool, caps, ALL CAPS, caps lock, uppercase,lowercase,title case, sentence case, free tool, webmaster tool, text transform, jQuery, JoeApple, text transformation">
+		<meta name="robots" content="index, follow">
+		<meta name="author" content="Joe Apple">
+		<meta name="copyright" content="JoeApple">  
+		<!-- Monotype Font -->
+		<link href='http://fonts.googleapis.com/css?family=PT+Mono' rel='stylesheet' type='text/css'>
+		<!-- Bootstrap CSS -->
+		<link rel="stylesheet" href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css">
+		<link rel="stylesheet" href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap-theme.min.css">
+		<!-- Font Awesome -->
+		<link href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css" rel="stylesheet">
+		<!-- jQuery -->
+		<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
+		<script type="text/javascript" src="js/jquery.zclip.min.js"></script>
+		<!-- Bootstrap JS -->
+		<script src="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/js/bootstrap.min.js"></script>
+		<link href="css/animate.css" rel="stylesheet">
+		<script type="text/javascript" src="js/capslocked.js"></script>
+		<link href="css/style.css" rel="stylesheet">
+		
+	</head>
+	<body>
+		<div class="container-fluid">
+			<div class="row"> 
+				<div class="col-md-12 text-center">
+					<h1>cap.slocked.com</h1>
+				</div>
+				<div class="col-md-6  col-md-offset-3 text-center">
+					<textarea rows="5" class="col-md-6 form-control" id="thebox"></textarea>
+					<div class="col-md-4 col-first"><span class="pull-left copy-span"><button role="button" class="btn btn-default btn-sm btn-copy"><i class="fa fa-files-o"></i> Copy</button>&nbsp;</span></div>
+					<div class="col-md-4">
+						<div class="alert alert-success alert-copied"><i class="fa fa-thumbs-o-up"></i> Text copied!</div>
+						<div class="alert alert-danger alert-warned"><i class="fa fa-exclamation-circle"></i> Please enter text above</div>
+					</div>
+					<div class="col-md-4">
+						
+					</div>
+				</div>
+				<div class="col-md-6  col-md-offset-3 text-center btns-row">
+					<div class="btn-group">
+  						<button id="l-case" class="btn btn-primary btn-action">lowercase</button>
+                      	<button id="u-case" class="btn btn-primary btn-action">UPPERCASE</button>
+                     	<button id="t-case" class="btn btn-primary btn-action">Title Case</button>
+                      	<button id="s-case" class="btn btn-primary btn-action">Sentence case</button>
+                      	<button id="m-case" class="btn btn-primary btn-action">MiXeD cAsE</button>
+                      	<button type="button" class="btn btn-primary dropdown-toggle" data-toggle="dropdown">
+						    Replace <span class="caret"></span>
+						  </button>
+						  <ul class="dropdown-menu pull-right text-left" role="menu">
+						    <li><a id="rep-dash" class="btn-action" >Spaces with "-"</a></li>
+						    <li><a id="rep-unde" class="btn-action" >Spaces with "_"</a></li>
+						    <li><a id="rep-dspace" class="btn-action" >"-" with spaces</a></li>
+						    <li><a id="rep-uspace" class="btn-action" >"_" with spaces</a></li>
+						  </ul>
+					</div>
+  				</div>
+			</div>
+			
+			<div class="row">
+				<div class="col-md-6">
+						<span class="pull-right">
+							<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+							<!-- capslocked -->
+							<ins class="adsbygoogle"
+							     style="display:inline-block;width:336px;height:280px"
+							     data-ad-client="ca-pub-6345235116680072"
+							     data-ad-slot="3371223912"></ins>
+							<script>
+							(adsbygoogle = window.adsbygoogle || []).push({});
+							</script>
+						
+						</span>
+				</div>
+				<div class="col-md-6">
+						<span class="pull-left">
+							<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+							<!-- capslocked -->
+							<ins class="adsbygoogle"
+							     style="display:inline-block;width:336px;height:280px"
+							     data-ad-client="ca-pub-6345235116680072"
+							     data-ad-slot="3371223912"></ins>
+							<script>
+							(adsbygoogle = window.adsbygoogle || []).push({});
+							</script>
+						
+						</span>
+				</div>
+			</div>
+		</div>
+		<div id="footer">
+	      <div class="container">
+			<div class="row text-muted ">
+				<div class="col-md-4">&copy; <a href="http://joeapple.com" target="_blank" >JoeApple</a></div>
+				<div class="col-md-4 col-md-offset-4"><a data-toggle="modal" href="#toolsModal" >Other tools</a> | <a data-toggle="modal" href="#aboutModal" >About</a>  | <a href="http://mxguarddog.com/" target="_blank">Spam Protection</a></div>
+			</div>
+	      </div>
+    	</div>
+    	
+    	<div class="modal fade" id="aboutModal" tabindex="-1" role="dialog" aria-labelledby=s"myModalLabel" aria-hidden="true">
+		    <div class="modal-dialog">
+		      <div class="modal-content">
+		        <div class="modal-header">
+		          <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+		          <h4 class="modal-title">About</h4>
+		        </div>
+		        <div class="modal-body">
+		        <span class="pull-right"><img src="http://joeapple.com/joeapple.png" alt="" /></span>
+				<p>Have you ever typed a long paragraph only to realize the Caps Lock button has been on the whole? Are you too busy to retype it? I call that "CAPS LOCKED"! To fix this problem just copy and paste the text into the text area and fix it up with one click. Click the copy button and you are good to go. You can also change it to sentence or title case.  </p>
+				Site built using:
+					<ul>
+						<li><a href="http://getbootstrap.com/" target="_blank">Bootstrap 3.0</a></li>
+						<li><a href="http://jquery.com/" target="_blank">JQuery</a></li>
+						<li><a href="http://zeroclipboard.org/" target="_blank">ZeroClipboard</a></li>
+						<li><a href="http://daneden.github.io/animate.css/" target="_blank">Animate.css</a></li>
+					</ul>
+		        </div>
+		        <div class="modal-footer">
+		          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+		        </div>
+		      </div>
+		    </div>
+  		</div>
+
+    	<div class="modal fade" id="toolsModal" tabindex="-1" role="dialog" aria-labelledby=s"myModalLabel" aria-hidden="true">
+		    <div class="modal-dialog">
+		      <div class="modal-content">
+		        <div class="modal-header">
+		          <button type="button" class="close" data-dismiss="modal" aria-hidden="true">&times;</button>
+		          <h4 class="modal-title">Tools</h4>
+		        </div>
+		        <div class="modal-body">
+				<p>Other tools and sites:</p>
+					<ul>
+					    <li><a href="http://listofrandomnames.com" target="_blank">List of Random Names</a></li>
+					    <li><a href="http://listofrandomwords.com" target="_blank">List of Random Words</a></li>
+					    <li><a href="https://randompasswordgenerator.co" target="_blank">Random Password Generator</a></li>
+					    <li><a href="https://randompassphrasegenerator.com/" target="_blank">Random Passphrase Generator</a></li>
+					    <li><a href="http://icons16x16.com" target="_blank">16 x 16 icons</a></li>
+					    <li><a href="http://howmanydayssince.net/" target="_blank">How Many Days Since?</a></li>
+						<li><a href="http://hexcodes.link/" target="_blank">Hexcodes.link</a></li>
+                        <li><a href="http://switchthelist.com/" target="_blank">Switch the list</a></li>
+                        
+                        
+					</ul>
+				</div>
+		        <div class="modal-footer">
+		          <button type="button" class="btn btn-default" data-dismiss="modal">Close</button>
+		        </div>
+		      </div>
+		    </div>
+  		</div>
+		<script>
+		  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+		
+		  ga('create', 'UA-95422-38', 'slocked.com');
+		  ga('send', 'pageview');
+		
+		</script>
+	</body>
+  
+</html>
