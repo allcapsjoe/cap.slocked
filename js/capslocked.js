@@ -2,8 +2,17 @@
  * @author JOE Apple
  */
 
+var clipboard = new ClipboardJS('.btn-copy');
+   
+
   $(document).ready(function (){
-				
+	clipboard.on('success', function(e) {
+	$(".alert-copied").show().addClass("animated fadeInLeft").one('webkitAnimationEnd mozAnimationEnd MSAnimationEnd oanimationend animationend', function(){
+		$(this).removeClass("animated fadeInLeft");
+  }).delay(2500).fadeOut("slow");	
+});
+
+
 				$(".btn-action").click(function() {
 					var actType = $(this).attr('id');
 					var theWords =  $.trim($("#thebox").val());
