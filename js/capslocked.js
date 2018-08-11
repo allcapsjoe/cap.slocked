@@ -6,8 +6,6 @@ var clipboard = new ClipboardJS('.btn-copy');
    
 
   $(document).ready(function (){
-	(adsbygoogle = window.adsbygoogle || []).push({});
-
 	clipboard.on('success', function(e) {
 	$(".alert-copied").show().addClass("animated fadeInLeft").one('webkitAnimationEnd mozAnimationEnd MSAnimationEnd oanimationend animationend', function(){
 		$(this).removeClass("animated fadeInLeft");
