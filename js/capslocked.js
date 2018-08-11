@@ -1,5 +1,5 @@
 /**
- * @author joe apple
+ * @author JOE Apple
  */
 
   $(document).ready(function (){
