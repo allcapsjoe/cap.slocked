@@ -10,7 +10,7 @@ html {
 			body {
 			  	color:#fff;
 			   	margin-bottom: 60px;
-			   	font-family: 'PT Mono';
+			   	font-family: Courier New, Courier, monospace;
 				background:
 				linear-gradient(27deg, #151515 5px, transparent 5px) 0 5px,
 				linear-gradient(207deg, #151515 5px, transparent 5px) 10px 0px,

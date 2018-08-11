@@ -60,19 +60,5 @@
 					
 					$(this).addClass("active").siblings().removeClass("active");
 					$(".btn-copy").animate({opacity: "1"}, 500);
-				});
-				
-				
-				
-				$('.btn-copy').zclip({
-				path:'js/ZeroClipboard.swf',
-				copy:function(){return $("#thebox").val();},
-				afterCopy:function(){
-						$(".alert-copied").show().addClass("animated fadeInLeft").one('webkitAnimationEnd mozAnimationEnd MSAnimationEnd oanimationend animationend', function(){
-      							$(this).removeClass("animated fadeInLeft");
-    						}).delay(1500).fadeOut("slow");	
-						
-				}
-			});
-				
+				});		
 			 });

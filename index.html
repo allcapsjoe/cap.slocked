@@ -8,22 +8,19 @@
 		<meta name="robots" content="index, follow">
 		<meta name="author" content="Joe Apple">
 		<meta name="copyright" content="JoeApple">  
-		<!-- Monotype Font -->
-		<link href='http://fonts.googleapis.com/css?family=PT+Mono' rel='stylesheet' type='text/css'>
 		<!-- Bootstrap CSS -->
 		<link rel="stylesheet" href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css">
-		<link rel="stylesheet" href="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap-theme.min.css">
 		<!-- Font Awesome -->
 		<link href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.min.css" rel="stylesheet">
 		<!-- jQuery -->
 		<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
-		<script type="text/javascript" src="js/jquery.zclip.min.js"></script>
 		<!-- Bootstrap JS -->
 		<script src="http://netdna.bootstrapcdn.com/bootstrap/3.1.1/js/bootstrap.min.js"></script>
-		<link href="css/animate.css" rel="stylesheet">
+		<link href="css/animate.min.css" rel="stylesheet">
 		<script type="text/javascript" src="js/capslocked.js"></script>
-		<link href="css/style.min.css" rel="stylesheet">
-		
+		<style>
+			html{position:relative;min-height:100%}#footer p{margin-top:20px;width:200px}body{color:#fff;margin-bottom:60px;font-family:Courier New,Courier,monospace;background:linear-gradient(27deg,#151515 5px,transparent 5px) 0 5px,linear-gradient(207deg,#151515 5px,transparent 5px) 10px 0,linear-gradient(27deg,#222 5px,transparent 5px) 0 10px,linear-gradient(207deg,#222 5px,transparent 5px) 10px 5px,linear-gradient(90deg,#1b1b1b 10px,transparent 10px),linear-gradient(#1d1d1d 25%,#1a1a1a 25%,#1a1a1a 50%,transparent 50%,transparent 75%,#242424 75%,#242424);background-color:#131313;background-size:20px 20px}#footer{position:absolute;bottom:0;width:100%;padding-top:10px;padding-bottom:10px;height:60px}.thebox{clear:both}.btns-row{margin-top:0}.copy-row{height:32px}.copy-span{margin-top:2px;height:32px}.btn-copy{margin-top:0;opacity:0}.btn-action{cursor:pointer}.alert-copied,.alert-warned{display:none}.col-first{padding-left:0;padding-right:30px}.alert{margin-top:2px;border-radius:4px;margin-bottom:0;padding:0}div.row{margin-bottom:10px}div.modal{color:#1a1a1a}
+		</style>
 	</head>
 	<body>
 		<div class="container-fluid">
@@ -33,7 +30,10 @@
 				</div>
 				<div class="col-md-6  col-md-offset-3 text-center">
 					<textarea rows="5" class="col-md-6 form-control" id="thebox"></textarea>
-					<div class="col-md-4 col-first"><span class="pull-left copy-span"><button role="button" class="btn btn-default btn-sm btn-copy"><i class="fa fa-files-o"></i> Copy</button>&nbsp;</span></div>
+					<div class="col-md-4 col-first">
+						<span class="pull-left copy-span">
+							<button role="button" class="btn btn-default btn-sm btn-copy"><i class="fa fa-files-o"></i> Copy</button>&nbsp;</span>
+						</div>
 					<div class="col-md-4">
 						<div class="alert alert-success alert-copied"><i class="fa fa-thumbs-o-up"></i> Text copied!</div>
 						<div class="alert alert-danger alert-warned"><i class="fa fa-exclamation-circle"></i> Please enter text above</div>
@@ -116,7 +116,6 @@
 					<ul>
 						<li><a href="http://getbootstrap.com/" target="_blank">Bootstrap 3.0</a></li>
 						<li><a href="http://jquery.com/" target="_blank">JQuery</a></li>
-						<li><a href="http://zeroclipboard.org/" target="_blank">ZeroClipboard</a></li>
 						<li><a href="http://daneden.github.io/animate.css/" target="_blank">Animate.css</a></li>
 					</ul>
 		        </div>
