@@ -1,4 +1,9 @@
-# cap.slocked
+# TODO
+- add https
+
+
+
+# cap.slocked.com
 Capitalization utilities single serving site
 
 [http://cap.slocked.com](http://cap.slocked.com)
