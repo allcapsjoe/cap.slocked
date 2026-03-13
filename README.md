@@ -4,7 +4,7 @@ cap.slocked is a static browser tool for transforming text between uppercase, lo
 
 ## Live Site
 
-- http://cap.slocked.com/
+- https://tools.ALLCAPSJOE.com/cap-slocked/
 
 ## What It Does
 
@@ -23,3 +23,4 @@ This is a mature single-purpose utility site. The codebase is intentionally simp
 ## License
 
 MIT
+
