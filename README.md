@@ -1,42 +1,27 @@
-# TODO
-- add https
+# cap.slocked
 
+cap.slocked is a static browser tool for transforming text between uppercase, lowercase, title case, sentence case, and related spacing formats.
 
+## Live Site
 
-# cap.slocked.com
-Capitalization utilities single serving site
+- https://tools.allcapsjoe.com/caps-locked/
 
-[http://cap.slocked.com](http://cap.slocked.com)
+## What It Does
 
-# Stuff to remember
+- Converts text to lowercase, uppercase, title case, sentence case, and mixed case
+- Replaces spaces with dashes or underscores and converts them back again
+- Includes copy-to-clipboard support for the transformed text
 
-## Uglify JS
+## Local Use
 
-First install [uglify](https://github.com/mishoo/UglifyJS2) globally
+Open `index.html` directly in a browser, or serve the repo from any static file server.
 
-    sudo npm install uglify-js -g
+## Project Status
 
- Then run this command in root of this directory
+This is a mature single-purpose utility site. The codebase is intentionally simple and is maintained on a lightweight, as-needed basis.
 
-    uglifyjs js/capslocked.js -o js/capslocked.min.js
+## License
 
-## Minfy CSS
+MIT
 
-First install [sqwish](https://github.com/ded/sqwish) globally
-
-    sudo npm install -g sqwish
-
-Then run this command in the root of this directory
-
-    sqwish css/style.css
-
-## Updates
-
-Before 8/11/18 updates - Google page speed test results 
-- desktop 84/100
-- mobile 75/100
-
-After 8/11/18 updates
-- desktop 98/100
-- mobile 99/100
 
